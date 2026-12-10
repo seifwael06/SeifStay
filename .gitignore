@@ -1,0 +1,11 @@
+.next*/
+node_modules/
+.env*
+!.env.example
+coverage/
+dist/
+*.log
+*.zip
+Thesis_Output/
+Thesis_Output_FINAL/
+output/
